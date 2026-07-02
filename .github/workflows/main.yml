@@ -38,5 +38,9 @@ jobs:
               --add-host=host.docker.internal:host-gateway \
               -e TZ=Asia/Jakarta \
               webhook-invoices
+              
+            echo "Cleanup old images"
+            docker image prune -af
+
 
             echo "Deploy done"
